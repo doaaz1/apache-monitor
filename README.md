@@ -63,7 +63,8 @@ apache-monitor/
 │   ├── architecture.md        # System components and data flow overview
 │   ├── BACKEND_README.md      # Detailed backend documentation
 │   ├── FRONTEND_INTEGRATION.md# API reference with JSON examples and fetch code
-│   └── sentinel.service       # Optional systemd service file (start at boot)
+│   ├── sentinel.service       # Optional systemd service file (start at boot)
+│   └── testing/               # Integration test plan, evidence screenshots and problems log
 ├── .gitignore                 # Ignored temporary, log, and local files
 └── README.md                  # Project overview and usage guide
 ```
@@ -132,6 +133,8 @@ Demonstration scenario:
 2. Run `sudo systemctl stop apache2`.
 3. Refresh the dashboard. Status shows `stopped` and health shows `offline`, while port 8080 stays reachable.
 4. Run `sudo systemctl start apache2`. Status returns to `running`.
+
+The full integration test plan (T1-T16), evidence screenshots and the problems log are in [`docs/testing/`](docs/testing/).
 
 ## Security Notes
 
